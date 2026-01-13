@@ -13,4 +13,4 @@ We then use LIME to interpret the model outputs and provide insights into invest
 - The data the model uses is in the datasets or EDA folders.
 - The model outputs including pickle files of the model and min-max scalar are in the model_outputs folder.
 - An app has been developed. The code for this can be found in the data_app folder and also in a separate repo.
-- The app is also available in a [separate repo](https://github.com/HazelMartindale/HDE_datathon_app) and deployed solution can be explored [here](https://hde-un-datathonapp.streamlit.app/).
+- The app is also available in a [separate repo](https://github.com/SaamuOmole/UN_Datathon) and the deployed solution can be explored [here](https://hde-un-datathonapp.streamlit.app/).
